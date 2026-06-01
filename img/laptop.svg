@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1962px" height="1124px" viewBox="0 0 1962 1124" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>laptop</title>
+    <defs>
+        <linearGradient x1="50%" y1="99.9642857%" x2="50%" y2="0.107142857%" id="linearGradient-1">
+            <stop stop-color="#1B1C1F" offset="0%"></stop>
+            <stop stop-color="#26272A" offset="5%"></stop>
+            <stop stop-color="#2A2B2E" offset="8%"></stop>
+            <stop stop-color="#323236" offset="10%"></stop>
+            <stop stop-color="#77787C" offset="50%"></stop>
+            <stop stop-color="#949599" offset="90%"></stop>
+            <stop stop-color="#8E8F93" offset="93%"></stop>
+            <stop stop-color="#8B8C90" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#828286" offset="0%"></stop>
+            <stop stop-color="#89898D" offset="0%"></stop>
+            <stop stop-color="#A7A7AA" offset="0%"></stop>
+            <stop stop-color="#C0C0C2" offset="0%"></stop>
+            <stop stop-color="#D3D3D5" offset="0%"></stop>
+            <stop stop-color="#E0E1E2" offset="0%"></stop>
+            <stop stop-color="#E8E9EA" offset="1%"></stop>
+            <stop stop-color="#EAEBEC" offset="1%"></stop>
+            <stop stop-color="#E6E7E8" offset="1%"></stop>
+            <stop stop-color="#C0C1C3" offset="2%"></stop>
+            <stop stop-color="#A5A6A9" offset="2%"></stop>
+            <stop stop-color="#959699" offset="3%"></stop>
+            <stop stop-color="#8F9093" offset="3%"></stop>
+            <stop stop-color="#96979A" offset="3%"></stop>
+            <stop stop-color="#ADADB0" offset="4%"></stop>
+            <stop stop-color="#BEBFC2" offset="6%"></stop>
+            <stop stop-color="#CBCBCE" offset="8%"></stop>
+            <stop stop-color="#D2D2D5" offset="10%"></stop>
+            <stop stop-color="#D4D4D7" offset="15%"></stop>
+            <stop stop-color="#DAD9DB" offset="33%"></stop>
+            <stop stop-color="#E5E4E6" offset="50%"></stop>
+            <stop stop-color="#DAD9DB" offset="68%"></stop>
+            <stop stop-color="#D4D4D7" offset="85%"></stop>
+            <stop stop-color="#D2D2D5" offset="90%"></stop>
+            <stop stop-color="#CBCBCE" offset="92%"></stop>
+            <stop stop-color="#BEBFC2" offset="94%"></stop>
+            <stop stop-color="#ADADB0" offset="96%"></stop>
+            <stop stop-color="#96979A" offset="97%"></stop>
+            <stop stop-color="#8F9093" offset="97%"></stop>
+            <stop stop-color="#939497" offset="97%"></stop>
+            <stop stop-color="#A0A1A3" offset="98%"></stop>
+            <stop stop-color="#B4B5B8" offset="98%"></stop>
+            <stop stop-color="#D1D2D4" offset="99%"></stop>
+            <stop stop-color="#EAEBEC" offset="99%"></stop>
+            <stop stop-color="#E8E9EA" offset="99%"></stop>
+            <stop stop-color="#E0E1E2" offset="100%"></stop>
+            <stop stop-color="#D3D3D5" offset="100%"></stop>
+            <stop stop-color="#C0C0C2" offset="100%"></stop>
+            <stop stop-color="#A7A7AA" offset="100%"></stop>
+            <stop stop-color="#89898D" offset="100%"></stop>
+            <stop stop-color="#828286" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="49.7418244%" x2="99.9999238%" y2="49.7418244%" id="linearGradient-3">
+            <stop stop-color="#949599" offset="0%"></stop>
+            <stop stop-color="#A8A9AC" offset="2%"></stop>
+            <stop stop-color="#BCBCBF" offset="4%"></stop>
+            <stop stop-color="#C9CACC" offset="6%"></stop>
+            <stop stop-color="#D2D2D4" offset="9%"></stop>
+            <stop stop-color="#D4D4D6" offset="15%"></stop>
+            <stop stop-color="#DBDBDE" offset="50%"></stop>
+            <stop stop-color="#D4D4D6" offset="83%"></stop>
+            <stop stop-color="#D2D2D4" offset="90%"></stop>
+            <stop stop-color="#CACACD" offset="93%"></stop>
+            <stop stop-color="#BDBDC0" offset="96%"></stop>
+            <stop stop-color="#ABABAE" offset="98%"></stop>
+            <stop stop-color="#949599" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="53.8280802%" cy="68.3138238%" fx="53.8280802%" fy="68.3138238%" r="49.8587928%" id="radialGradient-4">
+            <stop stop-color="#141414" offset="0%"></stop>
+            <stop stop-color="#171717" offset="51%"></stop>
+            <stop stop-color="#212121" offset="92%"></stop>
+            <stop stop-color="#242424" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="laptop" fill-rule="nonzero">
+            <path d="M1726.61,0 L232.61,0 C203.280818,0.0330656252 179.513066,23.8008184 179.48,53.13 L179.48,1083 L1779.75,1083 L1779.75,53.13 C1779.71143,23.7992009 1755.94081,0.0330545115 1726.61,0 L1726.61,0 Z" id="Path" fill="#CCCCCC"></path>
+            <path d="M184.86,1083 L184.86,53.13 C184.893069,26.8013465 206.23134,5.46754853 232.56,5.44 L1726.61,5.44 C1752.94094,5.46204753 1774.28243,26.7990641 1774.31,53.13 L1774.31,1083 L184.86,1083 Z" id="Path" fill="#FFFFFF"></path>
+            <path d="M0,1096 C1.22,1096.28 122.33,1124 193.59,1124 L1767.59,1124 C1838.85,1124 1959.97,1096.32 1961.18,1096 L0,1096 Z" id="Path" fill="url(#linearGradient-1)"></path>
+            <polygon id="Path" fill="url(#linearGradient-2)" points="1961.17 1082.95 0 1082.95 0 1096.02 0 1096.02 0 1096.03 1961.17 1096.03 1961.17 1096.02 1961.17 1096.02"></polygon>
+            <path d="M1168.78056,1094.59 L1168.78056,1083 L792.39,1083 L792.39,1094.64 C792.409315,1095.48192 792.770323,1096.27974 793.39,1096.85 C793.970297,1097.31764 794.574441,1097.7549 795.2,1098.16 C798.09,1099.68 805.47,1100.43 822.85,1100.43 L1138.31,1100.43 C1155.57,1100.43 1162.75,1099.32 1165.89,1098.18 C1165.89,1098.18 1166.45,1098.09 1167.72,1096.92 C1168.40358,1096.34062 1168.79238,1095.486 1168.78056,1094.59 L1168.78056,1094.59 Z" id="Path" fill="url(#linearGradient-3)"></path>
+            <path d="M979.59,30.5799884 C976.062182,30.5759543 972.879486,32.6979472 971.526644,35.9560655 C970.173802,39.2141839 970.917378,42.9664504 973.410492,45.4624268 C975.903606,47.9584032 979.655017,48.7062841 982.914686,47.3571818 C986.174354,46.0080795 988.3,42.8278203 988.3,39.3 C988.3,34.4879795 984.402017,30.5855184 979.59,30.5799884 Z" id="Path" fill="url(#radialGradient-4)"></path>
+            <circle id="Oval" fill="#203C72" cx="979.59" cy="39.3" r="3.87"></circle>
+            <path d="M981.61,39.3 C981.61,40.4045695 980.714569,41.3 979.61,41.3 C978.505431,41.3 977.61,40.4045695 977.61,39.3 C977.61,38.1954305 978.505431,37.3 979.61,37.3 C980.714569,37.3 981.61,38.1954305 981.61,39.3 Z" id="Path" fill="#0E2641"></path>
+        </g>
+    </g>
+</svg>

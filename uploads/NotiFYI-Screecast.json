@@ -1,0 +1,68 @@
+{
+    "title": "NotiFYI-Screecast",
+    "description": "This is \"NotiFYI-Screecast\" by Jessica Kennon Spencer on Vimeo, the home for high quality videos and the people who love them.",
+    "url": "https://vimeo.com/518187210",
+    "type": "video",
+    "tags": [],
+    "feeds": [],
+    "images": [
+        {
+            "url": "https://i.vimeocdn.com/video/1073215847_960.jpg",
+            "width": 960,
+            "height": 584,
+            "size": 560640,
+            "mime": "image/jpeg"
+        },
+        {
+            "url": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1073215847_1280x778.jpg&src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png",
+            "width": 1280,
+            "height": 778,
+            "size": 995840,
+            "mime": "image/png"
+        }
+    ],
+    "image": "https://i.vimeocdn.com/video/1073215847_960.jpg",
+    "imageWidth": 960,
+    "imageHeight": 584,
+    "code": "<iframe src=\"https://player.vimeo.com/video/518187210?app_id=122963\" width=\"1184\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen title=\"NotiFYI-Screecast\"></iframe>",
+    "width": 1184,
+    "height": 720,
+    "aspectRatio": 60.811,
+    "authorName": "Jessica Kennon Spencer",
+    "authorUrl": "https://vimeo.com/user89258907",
+    "providerIcons": [
+        {
+            "url": "https://vimeo.com/favicon.ico",
+            "width": 32,
+            "height": 32,
+            "size": 1024,
+            "mime": "image/vnd.microsoft.icon"
+        },
+        {
+            "url": "https://i.vimeocdn.com/favicon/main-touch_180",
+            "width": 180,
+            "height": 180,
+            "size": 32400,
+            "mime": null
+        },
+        {
+            "url": "https://f.vimeocdn.com/images_v6/favicon.ico?b5634c89f7658cce20f6740542556bbf1de770bc",
+            "width": 32,
+            "height": 32,
+            "size": 1024,
+            "mime": "image/vnd.microsoft.icon"
+        },
+        {
+            "url": "https://i.vimeocdn.com/favicon/main-touch_144",
+            "width": 144,
+            "height": 144,
+            "size": 20736,
+            "mime": null
+        }
+    ],
+    "providerIcon": "https://i.vimeocdn.com/favicon/main-touch_180",
+    "providerName": "Vimeo",
+    "providerUrl": "https://vimeo.com/",
+    "publishedTime": null,
+    "license": null
+}

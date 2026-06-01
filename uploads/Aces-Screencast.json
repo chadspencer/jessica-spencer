@@ -1,0 +1,68 @@
+{
+    "title": "Aces-Screencast",
+    "description": "This is \"Aces-Screencast\" by Jessica Kennon Spencer on Vimeo, the home for high quality videos and the people who love them.",
+    "url": "https://vimeo.com/518177909",
+    "type": "video",
+    "tags": [],
+    "feeds": [],
+    "images": [
+        {
+            "url": "https://i.vimeocdn.com/video/1073203625_960.jpg",
+            "width": 960,
+            "height": 536,
+            "size": 514560,
+            "mime": "image/jpeg"
+        },
+        {
+            "url": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1073203625_1280x781.jpg&src1=https%3A%2F%2Ff.vimeocdn.com%2Fimages_v6%2Fshare%2Fplay_icon_overlay.png",
+            "width": 1280,
+            "height": 780,
+            "size": 998400,
+            "mime": "image/png"
+        }
+    ],
+    "image": "https://i.vimeocdn.com/video/1073203625_960.jpg",
+    "imageWidth": 960,
+    "imageHeight": 536,
+    "code": "<iframe src=\"https://player.vimeo.com/video/518177909?app_id=122963\" width=\"1180\" height=\"720\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture\" allowfullscreen title=\"Aces-Screencast\"></iframe>",
+    "width": 1180,
+    "height": 720,
+    "aspectRatio": 61.017,
+    "authorName": "Jessica Kennon Spencer",
+    "authorUrl": "https://vimeo.com/user89258907",
+    "providerIcons": [
+        {
+            "url": "https://vimeo.com/favicon.ico",
+            "width": 32,
+            "height": 32,
+            "size": 1024,
+            "mime": "image/vnd.microsoft.icon"
+        },
+        {
+            "url": "https://i.vimeocdn.com/favicon/main-touch_180",
+            "width": 180,
+            "height": 180,
+            "size": 32400,
+            "mime": null
+        },
+        {
+            "url": "https://f.vimeocdn.com/images_v6/favicon.ico?9bea1599c60184e1254059b8b09e3b612ea3e487",
+            "width": 32,
+            "height": 32,
+            "size": 1024,
+            "mime": "image/vnd.microsoft.icon"
+        },
+        {
+            "url": "https://i.vimeocdn.com/favicon/main-touch_144",
+            "width": 144,
+            "height": 144,
+            "size": 20736,
+            "mime": null
+        }
+    ],
+    "providerIcon": "https://i.vimeocdn.com/favicon/main-touch_180",
+    "providerName": "Vimeo",
+    "providerUrl": "https://vimeo.com/",
+    "publishedTime": null,
+    "license": null
+}
